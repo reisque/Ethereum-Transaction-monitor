@@ -1,0 +1,4 @@
+.env
+seen_tx_hashes.json
+__pycache__/
+*.pyc
