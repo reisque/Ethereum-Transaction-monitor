@@ -9,6 +9,6 @@ Monitor Ethereum transactions in real time and receive alerts via:
 ## ⚙️ Setup
 
 ```bash
-git clone https://github.com/youruser/etherscan-monitor-pro
+git clone https://github.com/reisque/etherscan-monitor-pro
 cd etherscan-monitor-pro
 pip install -r requirements.txt
